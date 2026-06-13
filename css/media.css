@@ -1,0 +1,256 @@
+/* ============================================
+   MEDIA QUERIES - RESPONSIVE DESIGN
+   ============================================ */
+
+/* ─── Large Desktop (xl: 1280px+) ─── */
+@media (min-width: 1280px) {
+  .container { max-width: 1280px; }
+}
+
+/* ─── Desktop (lg: 1024px+) ─── */
+@media (min-width: 1024px) {
+  .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lg\:order-1 { order: 1; }
+  .lg\:order-2 { order: 2; }
+  .lg\:text-right { text-align: right; }
+  .lg\:justify-end { justify-content: flex-end; }
+  .lg\:justify-start { justify-content: flex-start; }
+  .lg\:mx-0 { margin-left: 0; margin-right: 0; }
+  .lg\:mr-0 { margin-right: 0; }
+  .lg\:gap-16 { gap: 4rem; }
+  .lg\:px-8 { padding-left: 2rem; padding-right: 2rem; }
+  .lg\:pt-0 { padding-top: 0; }
+  .lg\:col-span-2 { grid-column: span 2 / span 2; }
+
+  /* Show scroll indicator only on desktop */
+  .hidden.md\:flex { display: flex; }
+
+  /* Nav links show on desktop */
+  .nav-links { display: flex !important; }
+
+  /* Hide hamburger on desktop */
+  .hamburger { display: none !important; }
+
+  /* Timeline: alternate left/right cards */
+  #experience .relative.flex.items-center { min-height: 200px; }
+}
+
+/* ─── Tablet (md: 768px+) ─── */
+@media (min-width: 768px) {
+  .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .md\:col-span-2 { grid-column: span 2 / span 2; }
+  .md\:flex-row { flex-direction: row; }
+  .md\:mb-0 { margin-bottom: 0; }
+  .md\:px-8 { padding-left: 2rem; padding-right: 2rem; }
+  .md\:text-6xl { font-size: 3.75rem; line-height: 1; }
+  .md\:text-2xl { font-size: 1.5rem; line-height: 2rem; }
+  .md\:text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+  .md\:w-80 { width: 20rem; }
+  .md\:h-80 { height: 20rem; }
+  .md\:w-\[450px\] { width: 450px; }
+  .md\:h-\[450px\] { height: 450px; }
+  .md\:w-\[380px\] { width: 380px; }
+  .md\:h-\[380px\] { height: 380px; }
+  .md\:text-base { font-size: 1rem; line-height: 1.5rem; }
+
+  /* Testimonials: show 2 cards per slide */
+  .testimonial-card { width: 50%; }
+
+  /* Show md:flex elements */
+  .hidden.md\:flex { display: flex; }
+}
+
+/* ─── Small Tablet / Mobile (sm: 640px+) ─── */
+@media (min-width: 640px) {
+  .sm\:w-1\/2 { width: 50%; }
+}
+
+/* ═══════════════════════════════════════════
+   MOBILE (below 1024px)
+   ═══════════════════════════════════════════ */
+@media (max-width: 1023px) {
+  /* Show hamburger menu */
+  .hamburger { display: flex; }
+
+  /* Hide desktop nav links */
+  .nav-links { display: none; }
+
+  /* Hero section stacking */
+  #hero-section .grid { grid-template-columns: 1fr; }
+  #hero-section .order-2 { order: 2; }
+  #hero-section .order-1 { order: 1; }
+
+  /* About section */
+  #about .grid { grid-template-columns: 1fr; }
+
+  /* Portfolio */
+  #portfolio .grid { grid-template-columns: 1fr; }
+
+  /* Experience timeline */
+  .experience-section .relative > .absolute.right-1\/2 {
+    right: 1rem;
+    transform: none;
+  }
+
+  .experience-section .flex.items-center {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .experience-section .w-1\/2 {
+    width: 100%;
+    padding: 0 !important;
+  }
+
+  /* Show full-width timeline cards */
+  .timeline-card-left,
+  .timeline-card-right { margin-right: 2rem; }
+
+  /* Contact grid */
+  #contact .grid { grid-template-columns: 1fr; }
+
+  /* Footer grid */
+  #footer .grid { grid-template-columns: 1fr; }
+
+  /* Settings sidebar */
+  #settings-sidebar { width: 100%; max-width: 320px; }
+
+  /* Testimonials */
+  .testimonial-card { width: 100%; }
+}
+
+/* ═══════════════════════════════════════════
+   MOBILE (below 768px)
+   ═══════════════════════════════════════════ */
+@media (max-width: 767px) {
+  /* Typography scaling */
+  .text-5xl { font-size: 2.25rem !important; line-height: 2.5rem !important; }
+  .text-4xl { font-size: 2rem !important; }
+  .text-7xl { font-size: 3rem !important; }
+  .text-6xl { font-size: 2.5rem !important; }
+
+  /* Hero section */
+  #hero-section .pt-40 { padding-top: 7rem; }
+  #hero-section .gap-36 { gap: 2rem; }
+
+  /* Profile image */
+  .w-64 { width: 14rem; }
+  .h-64 { height: 14rem; }
+
+  /* Skills grid */
+  #skills-section .grid { grid-template-columns: 1fr; }
+  #skills-section .mt-16.grid { grid-template-columns: repeat(2, 1fr); }
+
+  /* Statistics section */
+  #statistics-section .grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+
+  /* Portfolio filters wrap */
+  #portfolio-filters { gap: 0.5rem; }
+  #portfolio-filters button { padding: 0.5rem 1rem; font-size: 0.875rem; }
+
+  /* Portfolio grid */
+  #portfolio .grid { grid-template-columns: 1fr; }
+
+  /* Experience section on mobile */
+  .experience-section .space-y-12 > * { margin-bottom: 1.5rem; }
+  .experience-section .absolute.right-1\/2 { display: none; } /* hide center line */
+  .experience-section .relative.flex.items-center { flex-direction: column; }
+  .experience-section .w-1\/2 { width: 100% !important; padding: 0 !important; }
+  .timeline-card-left,
+  .timeline-card-right { margin: 0 !important; }
+
+  /* Testimonials */
+  #next-testimonial,
+  #prev-testimonial { display: none !important; }
+
+  /* Contact */
+  #contact .space-y-8 > a,
+  #contact .space-y-8 > div { padding: 1rem; }
+
+  /* Scroll to top */
+  #scroll-to-top { left: 1rem; bottom: 1rem; width: 3rem; height: 3rem; }
+
+  /* Settings toggle */
+  #settings-toggle { top: auto; bottom: 5rem; transform: none; }
+
+  /* Footer */
+  #footer .grid { grid-template-columns: 1fr; gap: 2rem; }
+  #footer .col-span-1.md\:col-span-2 { grid-column: span 1; }
+
+  /* CTA buttons */
+  .flex.flex-wrap.justify-center.lg\:justify-end.gap-4.mb-10 {
+    gap: 0.75rem;
+  }
+
+  /* Tech stack */
+  .flex.flex-wrap.justify-center.lg\:justify-end.gap-2 {
+    justify-content: center;
+  }
+
+  /* Nav container */
+  #header .container { padding-top: 1rem; padding-bottom: 1rem; }
+
+  /* Mobile menu font size */
+  .mobile-menu a { font-size: 1.25rem; }
+
+  /* Testimonials CTA */
+  #testimonials .flex.justify-center.gap-4.flex-wrap { flex-direction: column; align-items: center; }
+  #testimonials .flex.justify-center.gap-4.flex-wrap a { width: 100%; text-align: center; }
+}
+
+/* ═══════════════════════════════════════════
+   VERY SMALL MOBILE (below 480px)
+   ═══════════════════════════════════════════ */
+@media (max-width: 479px) {
+  .container { padding-left: 1rem !important; padding-right: 1rem !important; }
+
+  #hero-section .text-4xl { font-size: 2rem !important; }
+
+  /* Quick stats in about */
+  #about .grid.grid-cols-3 { grid-template-columns: 1fr; }
+
+  /* Terminal font size */
+  .font-mono.text-sm { font-size: 0.7rem; }
+
+  /* Portfolio cards */
+  .portfolio-item .h-72 { height: 12rem; }
+
+  /* Statistics */
+  #statistics-section .text-5xl { font-size: 2.5rem !important; }
+  #statistics-section .w-24.h-24 { width: 4rem; height: 4rem; }
+  #statistics-section .text-4xl { font-size: 1.5rem !important; }
+
+  /* Contact social links */
+  #contact .flex.gap-4.justify-center a { width: 2.75rem; height: 2.75rem; }
+}
+
+/* ═══════════════════════════════════════════
+   REDUCED MOTION ACCESSIBILITY
+   ═══════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ═══════════════════════════════════════════
+   PRINT
+   ═══════════════════════════════════════════ */
+@media print {
+  #header,
+  #scroll-to-top,
+  #settings-toggle,
+  #settings-sidebar,
+  #settings-overlay { display: none !important; }
+
+  body { background: white !important; color: black !important; }
+  .dark body { background: white !important; color: black !important; }
+}
